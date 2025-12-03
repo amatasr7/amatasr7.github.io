@@ -3,17 +3,6 @@ body {
   font-family: sans-serif;
 }
 
-/* Marco del teléfono */
-.phone-frame {
-  width: 380px;
-  height: 680px;
-  background: #fff;
-  border-radius: 30px;
-  border: 2px solid #31493c;
-  position: relative;
-  overflow: hidden;
-}
-
 /* Secciones tipo pantalla completa */
 .page-section {
   width: 100%;
